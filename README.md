@@ -15,8 +15,8 @@ I sit at the intersection of **technology and process**, turning messy workflows
 ## 📌 Currently
 
 - 🎓 Studying B.Sc. Business Information Systems @ Hochschule Flensburg
-- 💼 Student assistant — building & maintaining the website for a new degree programme
-- 🏛️ Board member of the student council (Fachschaft Wirtschaftsinformatik)
+- 💼 Internship — Software Engineering
+- 📚 Adding Mandarin to my Portfolio of German, English & Vietnamese
 
 ---
 
