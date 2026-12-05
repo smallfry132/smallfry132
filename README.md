@@ -1,6 +1,6 @@
 # Hi, I'm Vinh 👋
 
-I'm a **Business Information Systems** student at Hochschule Flensburg 🇩🇪, with a semester abroad at Vietnamese-German University in Ho Chi Minh City 🇻🇳.
+I'm a **Business Information Systems** student from Germany 🇩🇪
 
 I sit at the intersection of **technology and process**, turning messy workflows into clean automated systems.
 
